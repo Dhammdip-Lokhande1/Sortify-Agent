@@ -19,7 +19,7 @@ Sortify is an offline-first concierge agent system that scans a messy folder, pa
 
 ## 📸 Project Preview
 
-![Sortify Landing & Analysis Dashboard](docs/images/sortify-hero.png)
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/63e8a930-9b70-4ad0-8a67-4da92c348cce" />
 
 > [!NOTE]
 > If you are setting up the project locally for the first time and need to capture screenshots for placeholders, please follow the guidelines in [docs/images/README.md](docs/images/README.md).
