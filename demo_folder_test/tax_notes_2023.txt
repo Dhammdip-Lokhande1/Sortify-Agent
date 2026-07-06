@@ -1,0 +1,43 @@
+Tax Year 2023 — Filing Notes
+
+Status: Married Filing Jointly
+Filing Deadline: April 15, 2024 (extension filed → October 15, 2024)
+
+INCOME SOURCES:
+- W-2 from TechCorp Inc. (Box 1): $94,500
+- Freelance / 1099-NEC: $10,200 (Schedule C)
+- Interest income (1099-INT, Chase Savings): $312
+- Investment dividends (1099-DIV, Vanguard): $820
+
+DEDUCTIONS (Itemizing — Schedule A):
+- Mortgage interest: N/A (renting)
+- State and local taxes (SALT): $8,450 — capped at $10k
+- Charitable donations: $1,200 (documented, receipts on file)
+- Student loan interest: $850
+
+BUSINESS EXPENSES (Schedule C — Freelance):
+- Home office (dedicated room, 120sqft / 900sqft apt): $2,480
+- Software subscriptions (Figma, Adobe, Notion): $1,140
+- Professional development (online courses): $650
+- Equipment (monitor, keyboard): $840
+- Total business deductions: $5,110
+
+ESTIMATED TAX PAYMENTS MADE:
+- Q1 Apr 2023: $1,200
+- Q2 Jun 2023: $1,200
+- Q3 Sep 2023: $1,200
+- Q4 Jan 2024: $1,200
+- Total paid: $4,800
+
+DOCUMENTS NEEDED:
+[ ] W-2 from TechCorp
+[ ] 1099-NEC from freelance clients (3 clients)
+[ ] 1099-INT from Chase
+[ ] 1099-DIV from Vanguard
+[ ] Home office measurement confirmation
+[ ] Receipts for all Schedule C deductions
+
+NOTES:
+- Use TurboTax Self-Employed or CPA (prefer CPA given freelance complexity)
+- Roth IRA contribution for 2023 can be made until April 15 deadline
+- Consider SEP-IRA to reduce self-employment tax burden

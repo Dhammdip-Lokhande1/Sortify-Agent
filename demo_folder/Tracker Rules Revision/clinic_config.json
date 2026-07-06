@@ -1,0 +1,6 @@
+{
+  "clinic_name": "Metro Health Clinic",
+  "active_rooms": 12,
+  "triage_levels": 5,
+  "integration_endpoint": "https://api.hospital-emr.internal/v1"
+}

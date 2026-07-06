@@ -1,0 +1,9 @@
+queue_management:
+  priority_algorithm: "Modified FIFO"
+  categories:
+    - name: "Emergency"
+      sla_minutes: 5
+    - name: "Scheduled Appointment"
+      sla_minutes: 15
+    - name: "Walk-in patient"
+      sla_minutes: 60

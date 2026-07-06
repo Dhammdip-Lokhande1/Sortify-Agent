@@ -1,0 +1,4 @@
+Clinical Triage & Patient Screening Protocol:
+Upon arrival, the nurse must assess the patient's vital signs.
+Urgent symptoms like respiratory distress or severe pain override regular scheduling slots.
+Patients with standard appointment slots are routed to rooms on a first-come, first-served basis.

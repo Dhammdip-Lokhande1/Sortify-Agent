@@ -1,0 +1,14 @@
+Random stuff I downloaded
+========================
+
+screenshot_zoom_call.png        - zoom meeting recording, not sure which project
+final_FINAL_v2.pdf             - some PDF, might be the Q3 report?
+untitled_notes.txt             - ideas I had at 2am, probably useless
+downloaded_article.html        - blog post about async Python I wanted to read
+random_numbers.csv             - test data? no idea what this was for
+logo_draft_1.svg               - very first logo attempt, terrible
+old_backup_march.zip           - backup of something from march
+
+These files probably don't belong to any specific project.
+Just random downloads that accumulated over time.
+Nothing important here — safe to archive or delete.

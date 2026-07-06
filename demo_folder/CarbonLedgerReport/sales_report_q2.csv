@@ -1,0 +1,4 @@
+SKU,ProductCategory,QuantitySold,RevenueUSD,InventoryRemaining
+SKU-990,Electronics,142,42600.00,12
+SKU-234,Apparel,410,8200.00,154
+SKU-102,Home Goods,87,3480.00,43

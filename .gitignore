@@ -1,0 +1,25 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Sortify specific local cache and logs
+plans_storage/*.json
+plans_storage/*.approved
+!plans_storage/.gitkeep
+undo_logs/*.json
+!undo_logs/.gitkeep
+embeddings_cache.json
+
+# OS files
+.DS_Store
+Thumbs.db

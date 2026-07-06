@@ -1,0 +1,7 @@
+{
+  "store_id": "HQ-01",
+  "active_discounts": [
+    {"campaign": "Summer Clearance", "discount_percent": 25, "start_date": "2026-07-10"},
+    {"campaign": "Back to School", "discount_percent": 15, "start_date": "2026-08-01"}
+  ]
+}

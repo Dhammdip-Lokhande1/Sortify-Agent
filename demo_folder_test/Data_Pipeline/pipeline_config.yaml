@@ -1,0 +1,43 @@
+# pipeline_config.yaml
+# DataFlow v2 — ETL pipeline configuration
+# Modify this file to tune the IngestBot pipeline behavior.
+
+pipeline:
+  name: "IngestBot v2"
+  version: "2.1.0"
+  environment: production
+
+input:
+  raw_dir: "data/raw"
+  file_pattern: "*.ndjson"
+  encoding: utf-8
+  skip_malformed_lines: true
+
+output:
+  processed_dir: "data/processed"
+  format: parquet           # options: parquet, json, csv
+  compression: snappy
+  partition_by: ["event_type", "date"]
+
+normalization:
+  schema_version: "2.1.0"
+  timestamp_fields:
+    - timestamp
+    - ts
+    - created_at
+  id_fields:
+    - id
+    - event_id
+  drop_null_events: false
+  hash_user_ids: true        # GDPR: hash PII before storage
+
+monitoring:
+  log_level: INFO
+  send_metrics_to: "localhost:9090"   # Prometheus pushgateway (local)
+  alert_on_error_rate: 0.05           # alert if >5% malformed events
+
+batch:
+  size: 1000
+  max_parallel_workers: 4
+  retry_attempts: 3
+  retry_delay_seconds: 5

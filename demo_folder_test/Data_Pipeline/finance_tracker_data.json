@@ -1,0 +1,35 @@
+{
+  "tracker_version": "1.4",
+  "currency": "USD",
+  "accounts": [
+    {
+      "name": "Chase Checking",
+      "type": "checking",
+      "balance": 4823.17,
+      "last_synced": "2024-08-01"
+    },
+    {
+      "name": "Vanguard VTSAX",
+      "type": "investment",
+      "balance": 28400.00,
+      "last_synced": "2024-08-01",
+      "notes": "Index fund — long term hold"
+    },
+    {
+      "name": "Roth IRA",
+      "type": "retirement",
+      "balance": 12750.00,
+      "contribution_limit_annual": 7000,
+      "contributed_ytd": 5500
+    }
+  ],
+  "recurring_expenses": [
+    { "name": "Rent", "amount": 1850, "day_of_month": 1, "category": "housing" },
+    { "name": "Car Payment", "amount": 420, "day_of_month": 15, "category": "transport" },
+    { "name": "Gym", "amount": 35, "day_of_month": 5, "category": "health" }
+  ],
+  "savings_goals": [
+    { "name": "Emergency Fund", "target": 20000, "current": 14200 },
+    { "name": "New Laptop", "target": 2500, "current": 800 }
+  ]
+}

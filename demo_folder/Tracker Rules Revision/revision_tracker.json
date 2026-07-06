@@ -1,0 +1,7 @@
+{
+  "semester": "Fall 2026",
+  "target_exams": [
+    {"subject": "Algorithms", "date": "2026-11-15", "confidence": 0.8},
+    {"subject": "Database Systems", "date": "2026-11-18", "confidence": 0.65}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "project": "EcoTrack Carbon Offsetting Scheme",
+  "verified_by": "Gold Standard",
+  "offsets": [
+    {"id": "offset_908", "type": "Reforestation", "tons": 25.0, "provider": "GreenForest Intl"},
+    {"id": "offset_112", "type": "Wind Farm", "tons": 50.0, "provider": "Aeolus Clean Energy"}
+  ]
+}

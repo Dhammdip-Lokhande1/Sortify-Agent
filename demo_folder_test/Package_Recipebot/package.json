@@ -1,0 +1,21 @@
+{
+  "name": "recipebot",
+  "version": "0.3.1",
+  "description": "NLP recipe parser — extracts structured ingredients and steps from plain text",
+  "main": "recipe_api.js",
+  "scripts": {
+    "start": "node recipe_api.js",
+    "dev": "nodemon recipe_api.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.0"
+  },
+  "keywords": ["recipe", "nlp", "parser", "cooking", "food"],
+  "license": "MIT"
+}

@@ -1,0 +1,6 @@
+compliance:
+  regulatory_body: "Environmental Protection Agency"
+  target_year: 2030
+  scope_1_max_metric_tons: 150.0
+  scope_2_max_metric_tons: 250.0
+  reporting_frequency: "Annually"

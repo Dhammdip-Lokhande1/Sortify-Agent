@@ -1,0 +1,10 @@
+study_sessions:
+  monday:
+    duration_mins: 120
+    topic: "Data Structures & Algorithms"
+  wednesday:
+    duration_mins: 90
+    topic: "SQL Queries and Database Normalization"
+  saturday:
+    duration_mins: 180
+    topic: "Linear Algebra & Vector Calculus"

@@ -1,0 +1,5 @@
+Timestamp,Activity,EmissionSource,CO2e_kg
+2026-07-01,Commute,Gasoline Car,4.2
+2026-07-02,Server Hosting,AWS Cloud,0.85
+2026-07-03,Office Heating,Natural Gas,12.4
+2026-07-04,Courier Delivery,Electric Van,0.1

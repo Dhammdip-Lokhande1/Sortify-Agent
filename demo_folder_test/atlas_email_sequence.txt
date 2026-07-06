@@ -1,0 +1,51 @@
+Subject: Project Atlas — Q3 Campaign Launch Sequence
+
+Email 1 — Day 0 (Onboarding)
+Subject: Your enterprise trial starts now
+
+Hi {{first_name}},
+
+Welcome to Atlas. Your team now has access to the full enterprise tier for 14 days.
+
+Here's what's different at the enterprise level:
+• Unlimited workspaces
+• SSO + SAML 2.0
+• Dedicated onboarding specialist
+• 99.99% SLA with financial backing
+
+Your CSM is Sarah Chen. She'll reach out within 24 hours to schedule your kickoff call.
+
+---
+
+Email 2 — Day 3 (Feature spotlight)
+Subject: The feature your ops team will thank you for
+
+Hi {{first_name}},
+
+Three days in — let's talk about the one feature that enterprise ops teams consistently call out as a game-changer: role-based access control with audit logs.
+
+Every action is logged. Every permission is scoped. Compliance loves it.
+
+[Watch the 4-min walkthrough] → 
+
+---
+
+Email 3 — Day 10 (Social proof)
+Subject: How FinVault cut onboarding time by 60%
+
+FinVault processed 2,400 new hires last quarter. Their HR ops team needed something that scaled without adding headcount.
+
+[Read the case study] →
+
+---
+
+Email 4 — Day 13 (Closing)
+Subject: Your trial ends tomorrow — here's what happens next
+
+Hi {{first_name}},
+
+Quick heads-up: your 14-day enterprise trial wraps up tomorrow.
+
+If you're ready to move forward, Sarah can lock in your pricing today (our Q3 rates hold through July 31).
+
+[Talk to Sarah] →  [Extend trial 7 days] →

@@ -1,0 +1,25 @@
+{
+  "project": "Atlas",
+  "version": "2.1",
+  "brand": {
+    "primary": "#7C6EF7",
+    "secondary": "#4FA3F7",
+    "accent_success": "#4FD1A5",
+    "accent_warning": "#F7856B",
+    "background_dark": "#0A0B0F",
+    "background_surface": "#111318",
+    "text_primary": "#F0F2F7",
+    "text_secondary": "#8B8FA8"
+  },
+  "typography": {
+    "heading": "Inter 800",
+    "body": "Inter 400",
+    "mono": "JetBrains Mono 400"
+  },
+  "logo_variants": [
+    "atlas_logo_dark.svg",
+    "atlas_logo_light.svg",
+    "atlas_logo_icon.svg"
+  ],
+  "usage_notes": "Always use primary gradient for CTAs. Never place logo on busy backgrounds."
+}

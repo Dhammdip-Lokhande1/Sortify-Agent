@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sortify — Local Concierge Agent for Digital Hoarding</title>
+  <meta name="description" content="Sortify looks inside your messy folder the way a person would — not by file extension, but by what each file is actually for — and reorganizes it on your machine, with full undo, and zero data leaving your device." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+<!-- ===== HERO SECTION ===== -->
+<div id="app">
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">Sortify</span>
+        <span class="logo-badge">LOCAL</span>
+      </div>
+      <div class="header-status" id="statusBadge">
+        <span class="status-dot" id="statusDot"></span>
+        <span id="statusText">Connecting…</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== LANDING VIEW ===== -->
+  <section id="landingView" class="view active">
+    <div class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <div class="hero-tag">🔒 100% Offline · No Upload · No Cloud</div>
+        <h1 class="hero-title">
+          Your Downloads folder,<br />
+          <span class="gradient-text">understood</span> — not just sorted.
+        </h1>
+        <p class="hero-sub">
+          Sortify reads what your files are <em>actually for</em>, groups them by project intent,
+          and proposes a clean folder structure — entirely on your machine.
+        </p>
+
+        <div class="folder-picker-card">
+          <div class="picker-icon">📁</div>
+          <div class="picker-body">
+            <label class="picker-label" for="folderInput">Target Folder Path</label>
+            <div class="picker-row">
+              <input
+                id="folderInput"
+                type="text"
+                class="picker-input"
+                placeholder="e.g. C:\Users\You\Downloads"
+                autocomplete="off"
+                spellcheck="false"
+              />
+              <button class="btn btn-primary btn-analyze" id="analyzeBtn" onclick="startAnalysis()">
+                <span class="btn-icon">🔍</span>
+                Analyze Folder
+              </button>
+            </div>
+            <p class="picker-hint">
+              Paste the full path to any folder. Sortify will scan its contents locally.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-pills">
+          <span class="pill">📄 PDFs &amp; Docs</span>
+          <span class="pill">💻 Code Files</span>
+          <span class="pill">🖼️ Images</span>
+          <span class="pill">📊 Spreadsheets</span>
+          <span class="pill">⚙️ Config Files</span>
+          <span class="pill">↩️ Full Undo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROGRESS VIEW ===== -->
+  <section id="progressView" class="view">
+    <div class="progress-container">
+      <div class="progress-header">
+        <div class="progress-icon" id="progressIcon">🔍</div>
+        <h2 class="progress-title" id="progressTitle">Initializing…</h2>
+        <p class="progress-sub" id="progressSub">Getting ready to scan your folder</p>
+      </div>
+
+      <div class="pipeline-steps">
+        <div class="step" id="step-scanning">
+          <div class="step-icon">📁</div>
+          <div class="step-info">
+            <span class="step-label">Scan</span>
+            <span class="step-desc">Walking directory tree</span>
+          </div>
+          <div class="step-status">⏳</div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step" id="step-extracting">
+          <div class="step-icon">📖</div>
+          <div class="step-info">
+            <span class="step-label">Extract</span>
+            <span class="step-desc">Reading file content</span>
+          </div>
+          <div class="step-status">⏳</div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step" id="step-embedding">
+          <div class="step-icon">🧠</div>
+          <div class="step-info">
+            <span class="step-label">Embed</span>
+            <span class="step-desc">Local neural embeddings</span>
+          </div>
+          <div class="step-status">⏳</div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step" id="step-clustering">
+          <div class="step-icon">🔗</div>
+          <div class="step-info">
+            <span class="step-label">Cluster</span>
+            <span class="step-desc">Grouping by similarity</span>
+          </div>
+          <div class="step-status">⏳</div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step" id="step-reasoning">
+          <div class="step-icon">💡</div>
+          <div class="step-info">
+            <span class="step-label">Reason</span>
+            <span class="step-desc">Local LLM naming</span>
+          </div>
+          <div class="step-status">⏳</div>
+        </div>
+      </div>
+
+      <div class="progress-bar-outer">
+        <div class="progress-bar-inner" id="progressBar" style="width:0%"></div>
+      </div>
+      <div class="progress-percent" id="progressPercent">0%</div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEW VIEW ===== -->
+  <section id="reviewView" class="view">
+    <!-- Top bar -->
+    <div class="review-topbar">
+      <div class="review-topbar-left">
+        <button class="btn btn-ghost btn-sm" onclick="resetToLanding()">← Back</button>
+        <div class="review-meta" id="reviewMeta"></div>
+      </div>
+      <div class="review-topbar-right">
+        <button class="btn btn-secondary btn-sm" id="dryRunBtn" onclick="executePlan(true)">
+          🔍 Dry Run
+        </button>
+        <button class="btn btn-primary" id="approveAllBtn" onclick="approveAll()">
+          ✅ Approve All &amp; Execute
+        </button>
+      </div>
+    </div>
+
+    <!-- Undo alert (hidden until needed) -->
+    <div class="undo-banner" id="undoBanner" style="display:none">
+      <span>✅ <strong id="undoBannerText"></strong> files moved successfully.</span>
+      <button class="btn btn-danger btn-sm" id="undoBtn" onclick="undoLastRun()">↩ Undo</button>
+    </div>
+
+    <!-- Safety Guardian Banner -->
+    <div class="safety-banner" id="safetyBanner" style="display:none">
+      <div style="font-weight:700;" id="safetyStatusText">🛡️ Safety Status</div>
+      <div id="safetyWarningsText">Warnings will appear here.</div>
+    </div>
+
+    <!-- Split view -->
+    <div class="split-view">
+      <!-- Left: Before -->
+      <div class="panel panel-before">
+        <div class="panel-header">
+          <span class="panel-title">📂 Before</span>
+          <span class="panel-badge" id="beforeCount">0 files</span>
+        </div>
+        <div class="file-tree" id="beforeTree"></div>
+      </div>
+
+      <!-- Right: After -->
+      <div class="panel panel-after">
+        <div class="panel-header">
+          <span class="panel-title">✨ After (Proposed)</span>
+          <span class="panel-badge" id="afterCount">0 clusters</span>
+        </div>
+        <div class="clusters-list" id="clustersList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SUCCESS VIEW ===== -->
+  <section id="successView" class="view">
+    <div class="success-container">
+      <div class="success-icon">🎉</div>
+      <h2 class="success-title">Files Organized!</h2>
+      <p class="success-sub" id="successSub"></p>
+      <div class="success-actions">
+        <button class="btn btn-danger" id="successUndoBtn" onclick="undoLastRun()">
+          ↩ Undo This Run
+        </button>
+        <button class="btn btn-primary" onclick="resetToLanding()">
+          🔍 Analyze Another Folder
+        </button>
+      </div>
+      <div class="success-log" id="successLog"></div>
+    </div>
+  </section>
+
+</div><!-- #app -->
+
+<!-- Edit cluster name modal -->
+<div id="editModal" class="modal-overlay" style="display:none" onclick="closeModal(event)">
+  <div class="modal-box">
+    <h3 class="modal-title">✏️ Rename Cluster</h3>
+    <input id="editNameInput" type="text" class="picker-input" style="margin-bottom:1rem" />
+    <div class="modal-actions">
+      <button class="btn btn-ghost" onclick="closeModal()">Cancel</button>
+      <button class="btn btn-primary" onclick="saveClusterName()">Save</button>
+    </div>
+  </div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

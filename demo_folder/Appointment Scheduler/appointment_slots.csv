@@ -1,0 +1,5 @@
+Time,PatientID,DoctorID,Reason,Priority
+09:00,P-871,D-04,Routine Checkup,Low
+09:30,P-329,D-09,Acute Migraine,Medium
+10:00,P-440,D-04,Post-Op Follow-up,Low
+10:30,P-101,D-12,Chest Pain,Critical

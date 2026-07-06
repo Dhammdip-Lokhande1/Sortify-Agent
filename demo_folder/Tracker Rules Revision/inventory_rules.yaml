@@ -1,0 +1,7 @@
+replenishment:
+  reorder_point_days: 14
+  default_safety_stock: 50
+  auto_reorder_enabled: true
+  vendors:
+    - name: "Global Supply Corp"
+      lead_time_days: 5
