@@ -291,7 +291,7 @@ This automatically sets up a virtual environment, installs dependencies, pulls c
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/YOUR_USERNAME/Sortify-Agent.git
+git clone https://github.com/Dhammdip-Lokhande1/Sortify-Agent.git
 cd "Sortify Agent"
 ```
 
@@ -462,8 +462,4 @@ By transitioning from extension-based sorting to semantic, context-aware analysi
 
 * **Run locally**: Double-click `run.bat` or run `python -m backend.cli doctor` to get started.
 * **Explore**: Review `demo_folder/` to see the dataset structure.
-* **License**: This project is licensed under the MIT License.
-#   S o r t i f y - A g e n t  
- #   S o r t i f y  
- #   S o r t i f y - A g e n t  
- 
+* **License**: This project is licensed under the [MIT License](LICENSE).

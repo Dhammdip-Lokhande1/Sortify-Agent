@@ -20,6 +20,19 @@ undo_logs/*.json
 !undo_logs/.gitkeep
 embeddings_cache.json
 
+# Test/demo artifacts (not part of the deliverable)
+demo_folder_test/
+
+# Internal dev / working notes (not part of the public release)
+newupdation.md
+Guidelines.md
+
+# IDE and editor files
+.vscode/
+.idea/
+*.code-workspace
+
 # OS files
 .DS_Store
 Thumbs.db
+desktop.ini
